@@ -46,7 +46,7 @@ Developed interactive dashboards to explore customer segments, purchasing patter
 ### Dashboard 2 Preview
 ![Dashboard 2](Dashboard-2.png)
 ### Dashboard 3 Preview
-![Dashboard 3](Dashboard3.png)
+![Dashboard 3](Dashboard-3.png)
 
 
 ## Business Insights & Recommendations:-
